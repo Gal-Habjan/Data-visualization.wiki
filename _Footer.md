@@ -1,0 +1,1 @@
+kliknite na zaslon
